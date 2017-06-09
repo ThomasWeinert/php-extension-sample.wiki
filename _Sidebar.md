@@ -1,5 +1,6 @@
 * [[Skeleton]]
   * [[Compile]]
+  * [[Test]]
 * [[PHPInfo]]
 * [[Functions]]
   * [[Arguments]]
