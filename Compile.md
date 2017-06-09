@@ -14,7 +14,7 @@ The standard configure command. The exact call depends on your makefile.
 
 ## make test
 
-`make test` compiles the configured build if needed and [[runs the tests|tests]].
+`make test` compiles the configured build if needed and [[runs the tests|test]].
 
 ## sudo make install
 
